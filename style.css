@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*---------------------------INDEX---------------------------*/
+
+.header {
+    color: #fff;
+    background-color: #000000;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 0px;
+}
+
+#logo {
+    width: 60px;
+    padding: 7px;
+    margin-left: 60px;
+    border-radius: 50px;
+}
+
+#texto-logo {
+    width: 400px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+}
+
+.menu a {
+    color: #fff;
+    font-size:12px;
+    text-decoration: none;
+    margin-right: 60px;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+.home {
+    background-image: url(imagens/fundo-pagina.png);
+    background-size: cover;    
+    background-position: center;
+}
+
+.main {
+    color: #fff;
+    height: 85vh;
+}
+
+.roda-pe {
+    color:#fff;
+    background-color: #101010;        
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 16px;
+}
+
+.paragrafo p {
+    align-items: center; 
+    padding: 4px;
+}
+
+.titulo {
+    color:rgb(181, 0, 0);
+    height: 40px;
+}
+
+.icons img {
+    width: 30px;
+    height: 28px;
+    margin-right: 30px;
+    border-radius: 10%;
+    
+}
+
+.bem-vindo {
+      
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 20px;
+}
+
+span { /*muda a cor só da palavra portfolio do título para vermelho.*/
+    color:rgb(181, 0, 0);
+}
+
+.bem-vindo p {
+    margin-top: 4px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+
+}
+
+/*---------------------------CONTATO---------------------------*/
+
+form{
+    width:500px;
+    padding:25px;
+
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    font-size: 20px;
+    
+}
+
+.inputs {
+    margin-bottom: 7px;
+    margin-top: 7px;
+}
+
+#botao {
+    margin-top: 20px;
+}
+
+.contato {
+    background-color:#fff;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 85vh;
+}
+
+main h1 {
+    text-align: center;
+
+}
+
+#titulo-mapa {
+    margin-bottom: 40px;
+}
+
+#botao{
+    color: #fff;
+    background-color: rgb(181, 0, 0);
+    width: 400px ;
+    height: 50px;
+    border-radius: 5px;
+    border:none;
+    cursor: pointer;
+}
+
+#botao:hover{
+    width: 400px ;
+    height: 50px;
+    border-radius: 5px;
+    border:none;
+    background-color: rgb(212, 0, 0);
+}
+
+.input {
+    padding: 10px;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+h1, h2, h3 {
+    font-family: "Oswald", sans-serif;
+}
+
+
+/*---------------------------SOBRE---------------------------*/
+
+
+p {
+    font-family: "Poppins", sans-serif;
+}
+
+#foto-perfil {
+    width: 350px;
+    height: 450px;
+    border-radius: 30px;
+}
+
+.sobre {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 85vh;
+    color: #fff;
+    font-size: 18px;
+}
+
+.sobre-main {
+    background-image: url(imagens/fundo-sobre-mim.png);
+    background-position: center;
+    background-size: cover;
+}
+
+.curiosidades p {
+    margin-bottom: 15px;
+}
+
+.sobre-mim p {
+    margin-bottom: 10px;
+}
+
+.sobre h1 {
+    margin-bottom: 60px;
+}
+
+.curiosidades {
+    background-color:#101010;
+    border-radius: 10px;
+    padding: 30px;
+}
